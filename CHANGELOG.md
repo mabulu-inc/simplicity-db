@@ -4,6 +4,15 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+### Changed
+
+- Maintenance release with **no runtime behavior changes**: the published code
+  is the same as 5.1.0. Development tooling is updated to current versions, and
+  the documentation site moves to Astro 7 and Starlight 0.43, clearing 43 of the
+  docs site's 47 dependency advisories. Release tooling no longer pulls in a
+  vulnerable `basic-ftp`; it was only ever a development dependency and never
+  reached consumers.
+
 ## [5.1.0] - 2026-11-13
 
 ### Added
