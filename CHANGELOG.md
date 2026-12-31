@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+## [5.1.2] - 2026-12-30
+
 ### Changed
 
 - Maintenance release with **no behavior changes**: the published code is the
