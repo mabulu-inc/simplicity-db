@@ -4,6 +4,11 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+### Changed
+
+- Maintenance release with **no behavior changes**: the published code is the
+  same as 5.1.1. Development tooling is updated to current versions.
+
 ## [5.1.1] - 2026-12-14
 
 ### Changed
